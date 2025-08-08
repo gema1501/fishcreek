@@ -1,0 +1,39 @@
+:root {
+  --bg-color: #6699ff;
+  --heading-text-color: #003366;
+  --text-color: #d5e3ff;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: var(--bg-color);
+  color: var(--heading-text-color);
+  font-family: serif;
+}
+
+header h1 {
+  line-height: 2;
+}
+
+header nav {
+  font-weight: bold;
+}
+
+.category {
+  color: var(--heading-text-color);
+  background-color: var(--bg-color);
+  font-weight: bold;
+  color: var(--heading-text-color);
+  font-size: 1.1em;
+}
+
+/* Footer */
+footer {
+  font-size: 0.7em;
+  font-style: italic;
+}
